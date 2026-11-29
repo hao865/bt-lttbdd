@@ -45,14 +45,11 @@ Những nội dung cần học gồm:
 
 ## Câu 4. Những năng lực nào chúng ta vẫn cần phát triển trong thời đại AI? Vì sao những năng lực đó quan trọng?
 
-- **Tư duy phản biện:** Giúp đánh giá tính chính xác của thông tin do AI cung cấp.
-- **Tư duy sáng tạo:** Giúp hình thành ý tưởng mới và phát triển sản phẩm có giá trị.
-- **Khả năng giải quyết vấn đề:** Giúp phân tích và lựa chọn giải pháp phù hợp với thực tế.
-- **Kỹ năng giao tiếp và làm việc nhóm:** Giúp phối hợp hiệu quả với những người khác.
-- **Khả năng tự học:** Giúp thích nghi với sự thay đổi nhanh chóng của công nghệ.
-- **Kỹ năng sử dụng AI:** Giúp nâng cao hiệu suất học tập và làm việc.
-- **Đạo đức và trách nhiệm:** Giúp sử dụng công nghệ đúng mục đích, bảo vệ quyền riêng tư và hạn chế các tác động tiêu cực.
+- Tư duy phản biện: Giúp đánh giá tính chính xác của thông tin do AI cung cấp.
+- Tư duy sáng tạo: Giúp hình thành ý tưởng mới và phát triển sản phẩm có giá trị.
+- Khả năng giải quyết vấn đề: Giúp phân tích và lựa chọn giải pháp phù hợp với thực tế.
+- Kỹ năng giao tiếp và làm việc nhóm: Giúp phối hợp hiệu quả với những người khác.
+- Khả năng tự học: Giúp thích nghi với sự thay đổi nhanh chóng của công nghệ.
+- Kỹ năng sử dụng AI: Giúp nâng cao hiệu suất học tập và làm việc.
+- Đạo đức và trách nhiệm: Giúp sử dụng công nghệ đúng mục đích, bảo vệ quyền riêng tư và hạn chế các tác động tiêu cực.
 
-## Kết luận
-
-Trong thời đại AI, con người cần thay đổi phương pháp học tập, từ việc ghi nhớ kiến thức sang hiểu bản chất, tư duy sáng tạo và vận dụng kiến thức vào thực tế. AI là công cụ hỗ trợ con người chứ không thể thay thế hoàn toàn vai trò của con người trong học tập và làm việc.
